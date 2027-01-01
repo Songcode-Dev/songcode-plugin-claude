@@ -1,0 +1,23 @@
+{
+  "name": "songcode",
+  "displayName": "Songcode",
+  "version": "2.0.2",
+  "description": "Work on your own Songcode songs with Claude: check your Ode line by line, edit and arrange your drafts, and export them as code or MIDI, with every change shown live in the Studio.",
+  "author": {
+    "name": "Songcode",
+    "email": "hello@songco.de",
+    "url": "https://songco.de"
+  },
+  "homepage": "https://docs.songco.de/developers/studio-helper/",
+  "license": "MIT",
+  "keywords": [
+    "ode",
+    "notation",
+    "editing",
+    "arranging",
+    "midi",
+    "code"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://songco.de/privacy#connections"
+}

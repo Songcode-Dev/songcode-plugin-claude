@@ -1,0 +1,15 @@
+{
+  "name": "songcode",
+  "owner": {
+    "name": "Songcode",
+    "email": "hello@songco.de"
+  },
+  "plugins": [
+    {
+      "name": "songcode",
+      "source": "./",
+      "description": "Work on your own Songcode songs with Claude: check your Ode line by line, edit and arrange your drafts, and export them as code or MIDI, with every change shown live in the Studio."
+    }
+  ],
+  "description": "Songcode for Claude: check, edit, arrange and export your own songs."
+}
